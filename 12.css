@@ -1,0 +1,19 @@
+/* .container{ */
+    /* background-color: gold; */
+/* } */
+.btn-info{
+    background-color: pink;
+}
+.card {
+    width: 250px;
+    height: 300px;
+}
+
+.card-img-top {
+    height: 150px;
+    object-fit: cover;
+}
+
+.card{
+    margin-top: 10px;
+}
